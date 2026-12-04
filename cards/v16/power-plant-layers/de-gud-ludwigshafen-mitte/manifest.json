@@ -1,0 +1,52 @@
+{
+ "site_id": "DE:gud-ludwigshafen-mitte",
+ "name": "GuD Ludwigshafen Mitte",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    137,
+    150,
+    712,
+    398
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    391,
+    108,
+    617,
+    434
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    88,
+    202,
+    346,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

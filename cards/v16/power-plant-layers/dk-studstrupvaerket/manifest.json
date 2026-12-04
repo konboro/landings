@@ -1,0 +1,40 @@
+{
+ "site_id": "DK:studstrupvaerket",
+ "name": "Studstrupvaerket",
+ "kind": "biomass",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    226,
+    108,
+    291,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    469,
+    149,
+    574,
+    461
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "site_id": "DE:hkw-niehl",
+ "name": "Niehl",
+ "kind": "gas",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    277,
+    236,
+    454,
+    437
+   ]
+  },
+  {
+   "file": "u0-1-2.webp",
+   "units": [
+    0,
+    1,
+    2
+   ],
+   "box": [
+    439,
+    108,
+    612,
+    440
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    274,
+    311,
+    414,
+    538
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    188,
+    343,
+    333,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

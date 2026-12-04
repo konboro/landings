@@ -1,0 +1,52 @@
+{
+ "site_id": "DE:hkw-wedel",
+ "name": "Wedel",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    177,
+    135,
+    613,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    266,
+    126,
+    437,
+    491
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    460,
+    108,
+    623,
+    480
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

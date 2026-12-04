@@ -1,0 +1,76 @@
+{
+ "site_id": "DE:kraftwerk-witznau",
+ "name": "Witznau",
+ "kind": "pumped",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    80,
+    144,
+    539,
+    426
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    512,
+    211,
+    721,
+    394
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    450,
+    244,
+    654,
+    431
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    374,
+    274,
+    583,
+    471
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    282,
+    300,
+    505,
+    514
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

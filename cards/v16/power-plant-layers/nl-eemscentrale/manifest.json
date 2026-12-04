@@ -1,0 +1,103 @@
+{
+ "site_id": "NL:eemscentrale",
+ "name": "Eemscentrale",
+ "kind": "gas",
+ "units": 5,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    345,
+    259,
+    444,
+    415
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    75,
+    285,
+    404,
+    554
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    456,
+    257,
+    552,
+    419
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    528,
+    239,
+    613,
+    397
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    589,
+    222,
+    671,
+    376
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    595,
+    108,
+    725,
+    356
+   ]
+  },
+  {
+   "file": "u1-2-3-4.webp",
+   "units": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "box": [
+    315,
+    265,
+    340,
+    547
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

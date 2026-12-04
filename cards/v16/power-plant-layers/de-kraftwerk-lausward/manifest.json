@@ -1,0 +1,65 @@
+{
+ "site_id": "DE:kraftwerk-lausward",
+ "name": "Lausward",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    75,
+    301,
+    282,
+    531
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    468,
+    188,
+    623,
+    364
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    374,
+    157,
+    726,
+    441
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    390,
+    126,
+    426,
+    509
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

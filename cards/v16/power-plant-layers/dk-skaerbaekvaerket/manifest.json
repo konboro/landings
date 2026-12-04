@@ -1,0 +1,40 @@
+{
+ "site_id": "DK:skaerbaekvaerket",
+ "name": "Skaerbaekvaerket",
+ "kind": "biomass",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    121,
+    178,
+    624,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    244,
+    108,
+    679,
+    485
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

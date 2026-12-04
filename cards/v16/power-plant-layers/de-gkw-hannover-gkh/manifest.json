@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:gkw-hannover-gkh",
+ "name": "GKW Hannover",
+ "kind": "coal",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    104,
+    108,
+    696,
+    562
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    298,
+    297,
+    430,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

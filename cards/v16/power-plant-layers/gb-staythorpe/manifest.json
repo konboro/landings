@@ -1,0 +1,66 @@
+{
+ "site_id": "GB:staythorpe",
+ "name": "Staythorpe",
+ "kind": "gas",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    218,
+    189,
+    411,
+    474
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    511,
+    108,
+    686,
+    355
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    114,
+    252,
+    324,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    443,
+    158,
+    629,
+    443
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

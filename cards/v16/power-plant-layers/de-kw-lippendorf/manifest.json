@@ -1,0 +1,42 @@
+{
+ "site_id": "DE:kw-lippendorf",
+ "name": "Lippendorf",
+ "kind": "lignite",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    220,
+    108,
+    635,
+    512
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    165,
+    142,
+    619,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

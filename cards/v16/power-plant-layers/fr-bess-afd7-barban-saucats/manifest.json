@@ -1,0 +1,30 @@
+{
+ "site_id": "FR:bess-afd7-barban-saucats",
+ "name": "Saucats (batteries)",
+ "kind": "other",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    207,
+    108,
+    593,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

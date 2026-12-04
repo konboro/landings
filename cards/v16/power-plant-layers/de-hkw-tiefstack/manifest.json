@@ -1,0 +1,52 @@
+{
+ "site_id": "DE:hkw-tiefstack",
+ "name": "Tiefstack",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    412,
+    108,
+    644,
+    409
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    156,
+    328,
+    323,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    275,
+    223,
+    431,
+    527
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

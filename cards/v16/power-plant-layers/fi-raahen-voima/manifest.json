@@ -1,0 +1,30 @@
+{
+ "site_id": "FI:raahen-voima",
+ "name": "Raahen Voima",
+ "kind": "other",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    196,
+    108,
+    604,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "site_id": "PL:ostroleka-b",
+ "name": "Ostrołęka",
+ "kind": "coal",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0-1-2.webp",
+   "units": [
+    0,
+    1,
+    2
+   ],
+   "box": [
+    563,
+    108,
+    617,
+    474
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    358,
+    276,
+    474,
+    499
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    275,
+    307,
+    396,
+    537
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    183,
+    339,
+    315,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

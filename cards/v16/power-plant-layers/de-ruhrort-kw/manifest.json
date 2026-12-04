@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:ruhrort-kw",
+ "name": "Ruhrort",
+ "kind": "coal",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    322,
+    256,
+    433,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    446,
+    108,
+    478,
+    520
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

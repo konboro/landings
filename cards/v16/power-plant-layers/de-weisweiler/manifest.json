@@ -1,0 +1,89 @@
+{
+ "site_id": "DE:weisweiler",
+ "name": "Weisweiler",
+ "kind": "lignite",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    361,
+    267,
+    387,
+    402
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    253,
+    289,
+    379,
+    424
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    253,
+    351,
+    270,
+    432
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    157,
+    210,
+    267,
+    371
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    117,
+    221,
+    267,
+    519
+   ]
+  },
+  {
+   "file": "u0-2.webp",
+   "units": [
+    0,
+    2
+   ],
+   "box": [
+    137,
+    108,
+    683,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "site_id": "PL:chorzow",
+ "name": "Elcho Chorzów",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    372,
+    112,
+    609,
+    496
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    191,
+    165,
+    454,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    299,
+    108,
+    332,
+    282
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

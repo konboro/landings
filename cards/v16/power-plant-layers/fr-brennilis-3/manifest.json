@@ -1,0 +1,40 @@
+{
+ "site_id": "FR:brennilis-3",
+ "name": "Brennilis",
+ "kind": "oil",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    75,
+    123,
+    726,
+    535
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    371,
+    156,
+    664,
+    517
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "site_id": "DE:niederauem",
+ "name": "Niederaußem",
+ "kind": "lignite",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    355,
+    149,
+    629,
+    502
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    173,
+    108,
+    439,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    112,
+    193,
+    214,
+    531
+   ]
+  },
+  {
+   "file": "u0-2.webp",
+   "units": [
+    0,
+    2
+   ],
+   "box": [
+    646,
+    318,
+    687,
+    391
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    597,
+    150,
+    688,
+    372
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

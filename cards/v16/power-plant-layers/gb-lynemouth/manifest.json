@@ -1,0 +1,64 @@
+{
+ "site_id": "GB:lynemouth",
+ "name": "Lynemouth",
+ "kind": "biomass",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    535,
+    108,
+    700,
+    390
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    419,
+    145,
+    596,
+    442
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    287,
+    185,
+    482,
+    501
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    100,
+    203,
+    146,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

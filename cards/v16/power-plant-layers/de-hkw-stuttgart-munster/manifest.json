@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:hkw-stuttgart-munster",
+ "name": "Stuttgart-Münster",
+ "kind": "other",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    306,
+    315,
+    408,
+    508
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    251,
+    108,
+    549,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

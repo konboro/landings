@@ -1,0 +1,40 @@
+{
+ "site_id": "PL:patnow-2",
+ "name": "Pątnów",
+ "kind": "lignite",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    104,
+    108,
+    698,
+    530
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    186,
+    371,
+    345,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

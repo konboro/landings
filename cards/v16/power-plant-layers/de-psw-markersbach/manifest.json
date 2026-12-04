@@ -1,0 +1,100 @@
+{
+ "site_id": "DE:psw-markersbach",
+ "name": "Markersbach",
+ "kind": "pumped",
+ "units": 6,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    80,
+    157,
+    589,
+    437
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    561,
+    209,
+    721,
+    348
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    516,
+    232,
+    671,
+    374
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    459,
+    256,
+    618,
+    402
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    400,
+    280,
+    562,
+    431
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    331,
+    302,
+    503,
+    464
+   ]
+  },
+  {
+   "file": "u5.webp",
+   "units": [
+    5
+   ],
+   "box": [
+    265,
+    329,
+    439,
+    497
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

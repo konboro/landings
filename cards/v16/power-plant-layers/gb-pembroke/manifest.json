@@ -1,0 +1,78 @@
+{
+ "site_id": "GB:pembroke",
+ "name": "Pembroke",
+ "kind": "gas",
+ "units": 5,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    101,
+    246,
+    306,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    438,
+    138,
+    611,
+    421
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    530,
+    108,
+    699,
+    379
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    336,
+    171,
+    518,
+    468
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    225,
+    207,
+    414,
+    520
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "site_id": "BE:vilvoorde",
+ "name": "Vilvoorde",
+ "kind": "other",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0-1-2-3.webp",
+   "units": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "box": [
+    119,
+    108,
+    600,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    608,
+    125,
+    681,
+    363
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    571,
+    137,
+    646,
+    379
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    537,
+    150,
+    610,
+    395
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    510,
+    164,
+    572,
+    371
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

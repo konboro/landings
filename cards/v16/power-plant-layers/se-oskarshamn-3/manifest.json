@@ -1,0 +1,30 @@
+{
+ "site_id": "SE:oskarshamn-3",
+ "name": "Oskarshamn",
+ "kind": "nuclear",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    125,
+    108,
+    675,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

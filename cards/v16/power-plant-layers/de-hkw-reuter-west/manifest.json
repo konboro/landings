@@ -1,0 +1,42 @@
+{
+ "site_id": "DE:hkw-reuter-west",
+ "name": "Reuter West",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    374,
+    143,
+    523,
+    388
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    124,
+    108,
+    676,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

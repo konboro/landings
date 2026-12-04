@@ -1,0 +1,55 @@
+{
+ "site_id": "PL:skawina",
+ "name": "Skawina",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    358,
+    108,
+    586,
+    314
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    390,
+    225,
+    648,
+    470
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    152,
+    302,
+    454,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

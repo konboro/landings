@@ -1,0 +1,65 @@
+{
+ "site_id": "DE:hamborn-kw",
+ "name": "Hamborn",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    179,
+    345,
+    224,
+    429
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    165,
+    108,
+    635,
+    578
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    198,
+    226,
+    269,
+    463
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    253,
+    193,
+    566,
+    488
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

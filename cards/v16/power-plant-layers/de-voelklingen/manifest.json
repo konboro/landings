@@ -1,0 +1,65 @@
+{
+ "site_id": "DE:voelklingen",
+ "name": "Voelklingen",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    380,
+    108,
+    652,
+    468
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    148,
+    318,
+    371,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    338,
+    298,
+    421,
+    499
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    396,
+    344,
+    412,
+    487
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

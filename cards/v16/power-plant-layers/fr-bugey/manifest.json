@@ -1,0 +1,76 @@
+{
+ "site_id": "FR:bugey",
+ "name": "Bugey",
+ "kind": "nuclear",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    78,
+    116,
+    377,
+    550
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    340,
+    270,
+    431,
+    404
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    588,
+    151,
+    723,
+    303
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    536,
+    185,
+    645,
+    346
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    453,
+    223,
+    583,
+    392
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

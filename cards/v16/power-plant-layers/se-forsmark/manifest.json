@@ -1,0 +1,104 @@
+{
+ "site_id": "SE:forsmark",
+ "name": "Forsmark",
+ "kind": "nuclear",
+ "units": 5,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    356,
+    237,
+    423,
+    397
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    357,
+    265,
+    374,
+    399
+   ]
+  },
+  {
+   "file": "u2-3.webp",
+   "units": [
+    2,
+    3
+   ],
+   "box": [
+    230,
+    155,
+    359,
+    359
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    467,
+    108,
+    654,
+    398
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    294,
+    339,
+    371,
+    519
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    294,
+    373,
+    315,
+    527
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    146,
+    230,
+    299,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

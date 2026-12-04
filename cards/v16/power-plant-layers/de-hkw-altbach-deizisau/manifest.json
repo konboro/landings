@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:hkw-altbach-deizisau",
+ "name": "Altbach/Deizisau",
+ "kind": "coal",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    134,
+    108,
+    666,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    202,
+    257,
+    620,
+    514
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

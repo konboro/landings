@@ -1,0 +1,52 @@
+{
+ "site_id": "SE:vartaverket",
+ "name": "Värtaverket",
+ "kind": "oil",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    209,
+    108,
+    638,
+    406
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    109,
+    220,
+    691,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    622,
+    114,
+    627,
+    194
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "site_id": "NL:eems-20",
+ "name": "Eems 20",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    437,
+    108,
+    705,
+    442
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    95,
+    280,
+    468,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

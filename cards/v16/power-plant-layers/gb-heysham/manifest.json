@@ -1,0 +1,77 @@
+{
+ "site_id": "GB:heysham",
+ "name": "Heysham",
+ "kind": "nuclear",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    81,
+    216,
+    541,
+    568
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    534,
+    250,
+    586,
+    418
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    532,
+    279,
+    548,
+    422
+   ]
+  },
+  {
+   "file": "u1-2.webp",
+   "units": [
+    1,
+    2
+   ],
+   "box": [
+    431,
+    145,
+    537,
+    346
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    566,
+    108,
+    719,
+    408
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

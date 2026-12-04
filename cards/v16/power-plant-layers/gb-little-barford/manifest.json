@@ -1,0 +1,40 @@
+{
+ "site_id": "GB:little-barford",
+ "name": "Little Barford",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    399,
+    108,
+    671,
+    464
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    129,
+    282,
+    470,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "site_id": "FR:super-bissorte",
+ "name": "Super Bissorte",
+ "kind": "pumped",
+ "units": 5,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    80,
+    152,
+    569,
+    431
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    540,
+    209,
+    721,
+    368
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    487,
+    239,
+    664,
+    398
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    422,
+    263,
+    603,
+    431
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    354,
+    292,
+    538,
+    466
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    272,
+    316,
+    468,
+    505
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

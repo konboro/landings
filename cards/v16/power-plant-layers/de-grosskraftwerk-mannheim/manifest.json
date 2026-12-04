@@ -1,0 +1,64 @@
+{
+ "site_id": "DE:grosskraftwerk-mannheim",
+ "name": "Grosskraftwerk Mannheim",
+ "kind": "coal",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    133,
+    108,
+    667,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    554,
+    152,
+    619,
+    265
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    488,
+    171,
+    507,
+    282
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    431,
+    190,
+    450,
+    304
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

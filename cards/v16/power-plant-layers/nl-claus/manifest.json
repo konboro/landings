@@ -1,0 +1,40 @@
+{
+ "site_id": "NL:claus",
+ "name": "Claus",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    292,
+    108,
+    623,
+    442
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    177,
+    347,
+    390,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

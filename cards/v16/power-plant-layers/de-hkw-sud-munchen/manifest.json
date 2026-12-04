@@ -1,0 +1,104 @@
+{
+ "site_id": "DE:hkw-sud-munchen",
+ "name": "HKW Süd München",
+ "kind": "gas",
+ "units": 5,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    277,
+    108,
+    446,
+    520
+   ]
+  },
+  {
+   "file": "u3-4.webp",
+   "units": [
+    3,
+    4
+   ],
+   "box": [
+    265,
+    114,
+    301,
+    371
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    437,
+    163,
+    456,
+    372
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    573,
+    190,
+    647,
+    331
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    523,
+    207,
+    603,
+    253
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    447,
+    202,
+    608,
+    420
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    153,
+    366,
+    336,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

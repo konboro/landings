@@ -1,0 +1,102 @@
+{
+ "site_id": "GB:drax",
+ "name": "Drax",
+ "kind": "biomass",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    87,
+    297,
+    373,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    462,
+    160,
+    713,
+    406
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    428,
+    308,
+    506,
+    410
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    383,
+    323,
+    461,
+    445
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    338,
+    342,
+    420,
+    466
+   ]
+  },
+  {
+   "file": "u2-3.webp",
+   "units": [
+    2,
+    3
+   ],
+   "box": [
+    457,
+    108,
+    500,
+    468
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    563,
+    275,
+    586,
+    425
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

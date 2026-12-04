@@ -1,0 +1,68 @@
+{
+ "site_id": "BE:drogenbos-tgv",
+ "name": "Drogenbos",
+ "kind": "gas",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    274,
+    180,
+    470,
+    442
+   ]
+  },
+  {
+   "file": "u0-1-2.webp",
+   "units": [
+    0,
+    1,
+    2
+   ],
+   "box": [
+    112,
+    108,
+    373,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    549,
+    157,
+    688,
+    396
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    479,
+    182,
+    623,
+    429
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "site_id": "NL:borssele-30",
+ "name": "Borssele",
+ "kind": "nuclear",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    75,
+    114,
+    133,
+    547
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    603,
+    139,
+    726,
+    320
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

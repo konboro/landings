@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:kraftwerk-romerbrucke",
+ "name": "Römerbrücke",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    331,
+    108,
+    595,
+    449
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    205,
+    377,
+    351,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

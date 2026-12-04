@@ -1,0 +1,65 @@
+{
+ "site_id": "DE:mittelsburen",
+ "name": "Mittelsbüren",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    440,
+    272,
+    563,
+    440
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    206,
+    366,
+    368,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    389,
+    341,
+    543,
+    548
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    551,
+    108,
+    594,
+    556
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}
