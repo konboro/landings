@@ -1,0 +1,52 @@
+{
+ "site_id": "PL:siersza",
+ "name": "Siersza",
+ "kind": "coal",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    116,
+    266,
+    386,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    355,
+    108,
+    684,
+    566
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    257,
+    281,
+    396,
+    557
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

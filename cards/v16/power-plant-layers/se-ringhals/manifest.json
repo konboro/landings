@@ -1,0 +1,92 @@
+{
+ "site_id": "SE:ringhals",
+ "name": "Ringhals",
+ "kind": "nuclear",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    344,
+    290,
+    450,
+    484
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    345,
+    332,
+    367,
+    493
+   ]
+  },
+  {
+   "file": "u2-3.webp",
+   "units": [
+    2,
+    3
+   ],
+   "box": [
+    116,
+    197,
+    348,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    609,
+    199,
+    684,
+    372
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    603,
+    240,
+    617,
+    375
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    407,
+    108,
+    611,
+    447
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:herdecke",
+ "name": "Herdecke",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    271,
+    326,
+    442,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    491,
+    108,
+    529,
+    493
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "site_id": "NL:hemweg",
+ "name": "Hemweg",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    390,
+    128,
+    636,
+    304
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    75,
+    212,
+    726,
+    529
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

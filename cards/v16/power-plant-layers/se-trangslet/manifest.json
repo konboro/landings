@@ -1,0 +1,64 @@
+{
+ "site_id": "SE:trangslet",
+ "name": "Trängslet",
+ "kind": "hydro",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    80,
+    142,
+    721,
+    519
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    488,
+    172,
+    669,
+    390
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    400,
+    203,
+    590,
+    432
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    308,
+    236,
+    504,
+    479
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

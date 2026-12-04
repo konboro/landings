@@ -1,0 +1,55 @@
+{
+ "site_id": "BE:amercoeur-1-r-tgv",
+ "name": "Amercoeur",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    369,
+    339,
+    459,
+    473
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    341,
+    376,
+    417,
+    505
+   ]
+  },
+  {
+   "file": "u0-1.webp",
+   "units": [
+    0,
+    1
+   ],
+   "box": [
+    140,
+    108,
+    660,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

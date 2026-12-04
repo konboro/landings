@@ -1,0 +1,40 @@
+{
+ "site_id": "DK:amagervaerket",
+ "name": "Amagervaerket",
+ "kind": "biomass",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    228,
+    108,
+    684,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    117,
+    321,
+    310,
+    551
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

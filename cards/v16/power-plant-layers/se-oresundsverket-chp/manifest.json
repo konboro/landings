@@ -1,0 +1,52 @@
+{
+ "site_id": "SE:oresundsverket-chp",
+ "name": "Öresundsverket",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    152,
+    108,
+    347,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    506,
+    157,
+    648,
+    424
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    437,
+    181,
+    584,
+    457
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

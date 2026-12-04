@@ -1,0 +1,64 @@
+{
+ "site_id": "FR:blayais",
+ "name": "Blayais",
+ "kind": "nuclear",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    508,
+    108,
+    663,
+    339
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    214,
+    207,
+    407,
+    480
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    123,
+    281,
+    313,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    509,
+    189,
+    677,
+    463
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

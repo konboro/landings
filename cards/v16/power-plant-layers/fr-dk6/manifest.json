@@ -1,0 +1,66 @@
+{
+ "site_id": "FR:dk6",
+ "name": "DK6 Dunkerque",
+ "kind": "gas",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    231,
+    204,
+    431,
+    516
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    96,
+    247,
+    308,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    527,
+    108,
+    704,
+    378
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    425,
+    141,
+    610,
+    426
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "site_id": "FR:cattenom",
+ "name": "Cattenom",
+ "kind": "nuclear",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    168,
+    206,
+    359,
+    579
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    499,
+    108,
+    632,
+    433
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    429,
+    137,
+    583,
+    485
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    320,
+    177,
+    499,
+    535
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

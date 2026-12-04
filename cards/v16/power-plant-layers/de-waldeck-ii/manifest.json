@@ -1,0 +1,52 @@
+{
+ "site_id": "DE:waldeck-ii",
+ "name": "Waldeck",
+ "kind": "pumped",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    80,
+    145,
+    585,
+    460
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    491,
+    256,
+    721,
+    466
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    408,
+    290,
+    644,
+    513
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

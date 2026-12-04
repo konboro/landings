@@ -1,0 +1,54 @@
+{
+ "site_id": "BE:herdersbrug-steg",
+ "name": "Herdersbrug",
+ "kind": "gas",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    403,
+    108,
+    595,
+    484
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    309,
+    137,
+    507,
+    529
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    205,
+    169,
+    414,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

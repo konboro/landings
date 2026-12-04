@@ -1,0 +1,52 @@
+{
+ "site_id": "GB:didcot-b",
+ "name": "Didcot B",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    191,
+    153,
+    360,
+    410
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    84,
+    201,
+    539,
+    574
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    551,
+    108,
+    715,
+    376
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

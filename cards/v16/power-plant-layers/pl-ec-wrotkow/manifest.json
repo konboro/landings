@@ -1,0 +1,40 @@
+{
+ "site_id": "PL:ec-wrotkow",
+ "name": "EC Lublin Wrotków",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    389,
+    108,
+    620,
+    397
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    118,
+    120,
+    682,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

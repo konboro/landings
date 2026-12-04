@@ -1,0 +1,30 @@
+{
+ "site_id": "FI:seinajoki",
+ "name": "Seinäjoki",
+ "kind": "other",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    75,
+    116,
+    726,
+    545
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

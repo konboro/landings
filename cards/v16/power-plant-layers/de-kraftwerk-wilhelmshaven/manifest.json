@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:kraftwerk-wilhelmshaven",
+ "name": "Wilhelmshaven",
+ "kind": "coal",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    98,
+    182,
+    161,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    616,
+    108,
+    702,
+    346
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

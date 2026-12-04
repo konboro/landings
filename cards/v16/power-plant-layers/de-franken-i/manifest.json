@@ -1,0 +1,52 @@
+{
+ "site_id": "DE:franken-i",
+ "name": "Franken",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    209,
+    108,
+    487,
+    460
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    132,
+    130,
+    464,
+    468
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    168,
+    120,
+    668,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

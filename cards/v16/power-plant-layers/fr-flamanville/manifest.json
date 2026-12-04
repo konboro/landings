@@ -1,0 +1,52 @@
+{
+ "site_id": "FR:flamanville",
+ "name": "Flamanville",
+ "kind": "nuclear",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    233,
+    146,
+    424,
+    407
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    136,
+    223,
+    373,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    484,
+    108,
+    664,
+    423
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

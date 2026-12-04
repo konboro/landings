@@ -1,0 +1,42 @@
+{
+ "site_id": "GB:vpi-immingham",
+ "name": "VPI Immingham",
+ "kind": "gas",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    105,
+    189,
+    471,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    388,
+    108,
+    695,
+    450
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

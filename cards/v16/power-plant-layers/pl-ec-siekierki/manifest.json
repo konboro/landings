@@ -1,0 +1,40 @@
+{
+ "site_id": "PL:ec-siekierki",
+ "name": "EC Siekierki",
+ "kind": "coal",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    159,
+    108,
+    642,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    522,
+    277,
+    598,
+    496
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

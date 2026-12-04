@@ -1,0 +1,40 @@
+{
+ "site_id": "FI:keljonlahti",
+ "name": "Keljonlahti",
+ "kind": "other",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    546,
+    108,
+    650,
+    401
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    150,
+    144,
+    199,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

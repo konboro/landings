@@ -1,0 +1,100 @@
+{
+ "site_id": "FR:bathie",
+ "name": "Bathie",
+ "kind": "hydro",
+ "units": 6,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    80,
+    154,
+    721,
+    503
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    562,
+    175,
+    686,
+    325
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    505,
+    196,
+    633,
+    351
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    446,
+    219,
+    578,
+    379
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    383,
+    242,
+    519,
+    409
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    316,
+    267,
+    457,
+    440
+   ]
+  },
+  {
+   "file": "u5.webp",
+   "units": [
+    5
+   ],
+   "box": [
+    247,
+    294,
+    390,
+    473
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

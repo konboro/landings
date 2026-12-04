@@ -1,0 +1,68 @@
+{
+ "site_id": "PL:rybnik",
+ "name": "Rybnik",
+ "kind": "coal",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    526,
+    269,
+    639,
+    372
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    449,
+    296,
+    567,
+    407
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    362,
+    327,
+    490,
+    445
+   ]
+  },
+  {
+   "file": "u0-1-2.webp",
+   "units": [
+    0,
+    1,
+    2
+   ],
+   "box": [
+    152,
+    108,
+    648,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "site_id": "DE:kraftwerk-walheim",
+ "name": "Walheim",
+ "kind": "oil",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    130,
+    108,
+    592,
+    579
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    424,
+    268,
+    670,
+    440
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

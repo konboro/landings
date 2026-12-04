@@ -1,0 +1,40 @@
+{
+ "site_id": "NL:delesto-2",
+ "name": "Delesto",
+ "kind": "gas",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    426,
+    108,
+    637,
+    443
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    163,
+    271,
+    517,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

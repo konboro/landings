@@ -1,0 +1,40 @@
+{
+ "site_id": "FR:montereau-5",
+ "name": "Montereau",
+ "kind": "oil",
+ "units": 1,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    385,
+    108,
+    683,
+    458
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    117,
+    241,
+    468,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

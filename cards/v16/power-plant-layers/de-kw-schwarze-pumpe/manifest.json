@@ -1,0 +1,42 @@
+{
+ "site_id": "DE:kw-schwarze-pumpe",
+ "name": "Schwarze Pumpe",
+ "kind": "lignite",
+ "units": 2,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    120,
+    108,
+    483,
+    579
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    435,
+    155,
+    680,
+    427
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

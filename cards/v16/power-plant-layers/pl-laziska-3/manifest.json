@@ -1,0 +1,81 @@
+{
+ "site_id": "PL:laziska-3",
+ "name": "Łaziska",
+ "kind": "coal",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    416,
+    263,
+    472,
+    309
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    341,
+    281,
+    399,
+    413
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    328,
+    301,
+    372,
+    395
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    229,
+    321,
+    283,
+    453
+   ]
+  },
+  {
+   "file": "u0-1-2-3.webp",
+   "units": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "box": [
+    109,
+    108,
+    691,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

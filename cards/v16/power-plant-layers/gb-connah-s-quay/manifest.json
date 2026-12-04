@@ -1,0 +1,66 @@
+{
+ "site_id": "GB:connah-s-quay",
+ "name": "Connah's Quay",
+ "kind": "gas",
+ "units": 4,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    83,
+    251,
+    317,
+    573
+   ]
+  },
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    256,
+    197,
+    464,
+    501
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    426,
+    150,
+    596,
+    438
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    539,
+    108,
+    717,
+    382
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

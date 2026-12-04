@@ -1,0 +1,64 @@
+{
+ "site_id": "FI:olkiluoto",
+ "name": "Olkiluoto",
+ "kind": "nuclear",
+ "units": 3,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    454,
+    108,
+    669,
+    397
+   ]
+  },
+  {
+   "file": "common.webp",
+   "units": "all",
+   "box": [
+    89,
+    325,
+    344,
+    578
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    472,
+    126,
+    711,
+    463
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    272,
+    204,
+    550,
+    579
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}

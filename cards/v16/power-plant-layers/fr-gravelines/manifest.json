@@ -1,0 +1,90 @@
+{
+ "site_id": "FR:gravelines",
+ "name": "Gravelines",
+ "kind": "nuclear",
+ "units": 6,
+ "size": [
+  800,
+  600
+ ],
+ "base": "base.webp",
+ "full": "full.webp",
+ "layers": [
+  {
+   "file": "u2.webp",
+   "units": [
+    2
+   ],
+   "box": [
+    205,
+    172,
+    349,
+    346
+   ]
+  },
+  {
+   "file": "u3.webp",
+   "units": [
+    3
+   ],
+   "box": [
+    363,
+    154,
+    489,
+    354
+   ]
+  },
+  {
+   "file": "u4.webp",
+   "units": [
+    4
+   ],
+   "box": [
+    515,
+    138,
+    635,
+    335
+   ]
+  },
+  {
+   "file": "u1.webp",
+   "units": [
+    1
+   ],
+   "box": [
+    194,
+    254,
+    350,
+    477
+   ]
+  },
+  {
+   "file": "u5.webp",
+   "units": [
+    5
+   ],
+   "box": [
+    610,
+    114,
+    726,
+    303
+   ]
+  },
+  {
+   "file": "u0.webp",
+   "units": [
+    0
+   ],
+   "box": [
+    75,
+    312,
+    254,
+    549
+   ]
+  }
+ ],
+ "ghost": {
+  "tint": "#969ca4",
+  "alpha": 0.55
+ }
+}
