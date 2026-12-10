@@ -9,7 +9,7 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/r/*"]
+    "run_worker_first": ["/r/*", "/t/*"]
   },
   "compatibility_flags": [
     "nodejs_compat"
