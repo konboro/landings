@@ -77,6 +77,7 @@
           <li><a href="/wiki/faq.html">FAQ and glossary</a></li>
           <li><a href="/wiki/changelog.html">What's new</a></li>
           <li><a href="/wiki/branches.html">Branches</a></li>
+          <li><a href="/wiki/power-plants.html">Power plants</a></li>
         </ol>
       </nav>
     </details>
@@ -94,7 +95,7 @@
         <ul class="ticks">
           <li>Tap anything within about 500 m to earn TC.</li>
           <li>The same asset can be tapped again after 5 minutes.</li>
-          <li>Your own assets pay for taps only when they are in your deck.</li>
+          <li>Your own assets pay in full for taps when they are in your deck, and half when they are outside it.</li>
           <li>Branches, agents, guild HQs and boosts let you play from a distance.</li>
         </ul>
       </section>
@@ -102,13 +103,16 @@
       <h2 id="what">What you see on the map</h2>
       <ul>
         <li><strong>Vehicles</strong> at their live positions: buses, trams, trains, metro trains, river buses, scooters, bikes and mopeds. Bikes waiting at a docking station share one pin with a number on it.</li>
-        <li><strong>Infrastructure</strong>: EV chargers, wind turbines, stops and stations, piers, cable cars and airports.</li>
+        <li><strong>Infrastructure</strong>: EV chargers, wind turbines, stops and stations, piers, cable cars, airports and <a href="/wiki/power-plants.html#map">power plants</a>.</li>
+        <li><strong>Refineries</strong> that guilds buy for their treasury. See <a href="/wiki/guilds.html#refineries">Guilds and friends</a>.</li>
         <li><strong>Landmarks</strong>: famous places you can tap for a free pack.</li>
         <li><strong>Other players</strong>, unless they are hidden. At street level their company name shows above their logo and their guild tag below it.</li>
-        <li><strong>Assets of other players</strong>: vehicles, scooters and bikes, stops and stations, EV chargers, wind turbines, cable cars, airports and planes in flight that already have an owner. Their pin has a small person badge, and the asset bar shows the owner (<span class="ui">OWNED BY</span>) and has no buy button. You can still tap them.</li>
+        <li><strong>Assets of other players</strong>: vehicles, scooters and bikes, stops and stations, EV chargers, wind turbines, cable cars, airports, power plants and planes in flight that already have an owner. Their pin has a small person badge, and the asset bar shows the owner (<span class="ui">OWNED BY</span>) on the left, under the asset's name, and has no buy button. You can still tap them.</li>
         </ul>
-      <p>When you zoom out, pins are grouped into clusters. Zoom in to street level to see single pins. Pins you can tap right now have a green ring, and the assets you own have a gold ring. Rarer assets have slightly bigger pins.</p>
-      <p>The switch in the top-left corner changes what the map shows: <span class="ui">ALL</span>, <span class="ui">MINE</span> (your own assets) or <span class="ui">IN RANGE</span> (only what you can reach now: your range, your agent zones and your guild's HQ zones). The game remembers your choice.</p>
+      <p>When you zoom out, the map shows country and city bubbles. Tap a country to zoom in to the pins. Flying planes are visible from afar too, in the colours of their owners' skins. Zoom in to street level to see single pins. Pins you can tap right now have a green ring, and the assets you own have a gold ring. Rarer assets have slightly bigger pins.</p>
+      <p>The <span class="ui">FILTERS</span> tile in the top-right corner opens the map filters. The row next to the filters changes what the map shows: <span class="ui">ALL</span>, <span class="ui">MINE</span> (your own assets), <span class="ui">IN RANGE</span> (only what you can reach now: your range, your agent zones, your guild's HQ zones and your Branch zones) or <span class="ui">FOR SALE</span> (only free assets you can buy). The closed tile shows the view you picked, and the game remembers it.</p>
+      <p>Below the view row are the asset types, with <span class="ui">POWER PLANTS</span> as one of them. Tap a type to hide or show it, or press and hold one to see only that type. Landmarks can be hidden the same way.</p>
+      <p>The button that centres the map on you and the HQ, agent and Branch buttons show a counter of the pins you can tap there right now.</p>
 
       <h2 id="range">Your range</h2>
       <p>You can tap anything within about <strong>500 m</strong> of where you stand. The circle around you on the map shows your range.</p>
@@ -119,10 +123,20 @@
         <li>After you tap an asset, you can tap it again after <strong>5 minutes</strong>.</li>
         <li>Piers pay for a tap too, about 120 TC. In range the tap collects the reward and shows the asset bar. Tap the icon or the name on the bar to open the pier card with its live schedule, the average number of boat arrivals per day and a buy button. Out of range the tap only shows the bar.</li>
         <li>Assets nobody owns and other players' assets always pay you. That includes other players' cable cars and their planes in flight.</li>
-        <li>Your own asset pays only when it is in your <span class="ui">ACTIVE DECK</span>. Outside the deck the game shows <span class="ui">Out of deck</span>.</li>
+        <li>Your own asset pays the full amount when it is in your <span class="ui">ACTIVE DECK</span> and half when it is outside the deck. The coin then shows <span class="ui">OFF DECK, 50%</span>.</li>
+        <li>The <span class="ui">×2 INCOME</span> boost doubles the tap reward too.</li>
+        <li>When you tap an asset inside another guild's HQ zone, 10% of the reward goes to that guild's treasury. See <a href="/wiki/guilds.html#zone-tax">Zone tax</a>.</li>
         <li>If a vehicle has just left its route when you tap it, the game tells you, removes the pin and refreshes the map.</li>
         <li>Taps also fill your <a href="/wiki/binder.html">Binder</a>.</li>
       </ul>
+      <h3 id="bar">The asset bar</h3>
+      <p>After a tap, a bar with the asset appears at the bottom of the map. Tap anywhere on it to open the asset card. On a free asset the bar shows its price, and tapping it shows the same card as in the store, with the price or with <span class="ui">GET CLOSER</span> and the distance when the asset is out of reach. A power plant block shows its output in MW and a gold price when it is free, or <span class="ui">TAKEN</span> when it has an owner.</p>
+      <p>Your own assets that you listed on the market show <span class="ui">ON MARKET</span>. Tap it to open your listings on the market. If you try to buy an asset you already own, the game tells you it is <span class="ui">Already yours</span>.</p>
+      <p>Short messages, such as the time until your next tap or the distance to an asset out of range, appear just above the bar.</p>
+      <h3 id="planes">Planes in the air</h3>
+      <p>Tap a flying plane and the map shows its trail and the route ahead. Routes avoid closed airspace. The bar shows the departure and arrival airports with local times. The bar and the trail take the colour or pattern of the owner's skin.</p>
+      <p>Show on map on the card of a flying plane zooms the map out so you can see the whole flight.</p>
+
       <h3 id="royalties">Royalties for owners</h3>
       <p>When another player taps an asset you own, you get a royalty. The player who tapped loses nothing.</p>
       <ul>
@@ -137,7 +151,9 @@
       <p>Tap a landmark in your range to get a random Mini, Standard or Premium pack (70%, 22% and 8% chance). You can tap each landmark once every 12 hours. The first tap also adds it to your Binder, with a pack waiting there. Open a landmark's card to read about the place.</p>
 
       <h2 id="players">Other players</h2>
-      <p>You can tap another player's pin when they are within your range or inside your guild's HQ zone. You get a TC reward, and the other player loses a small amount if they have enough TC. You can tap the same player once an hour. Players in ghost mode can't tap or be tapped.</p>
+      <p>You can tap another player's pin when it is within your range, your agent's zone or your guild HQ's zone. You get a TC reward, and the other player loses a small amount if they have enough TC. You can tap the same player once an hour. Players in ghost mode can't tap or be tapped.</p>
+      <p>After the tap, a player bar appears at the bottom of the map with their logo and name, your reward and the time until your next tap. Tap the logo to open their profile. From the bar you can also add the player as a friend, or open the chat if you are friends already.</p>
+      <p>When someone taps you, a narrow banner at the top of the screen shows the player's name and the amount you lost. Several taps are grouped into one banner.</p>
 
       <h2 id="share">Sharing a place</h2>
       <p>Press and hold any spot on the map to share it. Choose <span class="ui">Guild chat</span>, <span class="ui">Send to a friend</span> or <span class="ui">Share link</span>. In the chat the place arrives as a card with a <span class="ui">Show on map</span> button.</p>
@@ -149,12 +165,13 @@
         <video controls muted loop playsinline preload="none" width="1920" height="1080" poster="/wiki/video/agent-en.webp" aria-label="Deploying an agent">
           <source src="/wiki/video/agent-en.mp4" type="video/mp4">
         </video>
-        <figcaption><span class="howto-tag">How-to</span> Deploying an agent · 13 s, no sound</figcaption>
+        <figcaption><span class="howto-tag">How-to</span> Deploying an agent (15 s, no sound)</figcaption>
       </figure>
-      <p>Tap <span class="ui">AGENT</span> on the map, choose how long, then tap anywhere in the world to drop an agent zone of about 500 m. Inside it you tap and buy as if you were standing there.</p>
+      <p>Tap <span class="ui">AGENT</span> on the map, choose how long, then tap anywhere in the world to drop an agent zone of about 700 m. Inside it you tap and buy as if you were standing there.</p>
       <ul>
         <li>One 30-minute agent a day is free. Longer agents (1, 3 or 6 hours) cost diamonds.</li>
         <li>Up to 5 agents can be active at once.</li>
+        <li>Each active agent has its own button on the map with a countdown. Tap it to move the map to the agent zone, or press and hold it to recall the agent.</li>
         <li>Only you can see your agents. Recalling one early gives nothing back.</li>
       </ul>
       <h3 id="hq">Guild HQ</h3>
@@ -162,16 +179,27 @@
       <h3 id="branch">Branch</h3>
       <p>Your Branch is a zone of about 600 m around a landmark in the country you chose. You tap and collect Binder cards there from anywhere, day and night. See <a href="/wiki/branches.html">Branches</a>.</p>
       <h3 id="boost">Wider reach boost</h3>
-      <p>Tap <span class="ui">BOOST</span> and pick <span class="ui">WIDER REACH</span> to raise your own range to about 1 km for 30 minutes, 2 hours or 8 hours. Boosts cost diamonds.</p>
-      <p>Taps in agent and HQ zones count for daily and weekly bounties and the Binder. Buying there gets the in-range discount.</p>
+      <p>Tap <span class="ui">BOOST</span> and pick <span class="ui">WIDER REACH</span> to raise your own range to about 1 km for 30 minutes, 2 hours, 8 hours or 24 hours. Boosts cost diamonds.</p>
+      <p>Taps in agent and HQ zones count for daily and weekly bounties and the Binder. Buying there gets the in-range discount. In an agent zone you can also tap another player.</p>
 
       <h2 id="buy">Buying from the map</h2>
       <p>Tap a free asset to open its card. If it is in your range, or in an agent or HQ zone, you can buy it about 25% cheaper than the full price. More in <a href="/wiki/market.html">Market: buying and selling</a>.</p>
 
+      <h2 id="live-bar">LIVE bar</h2>
+      <p>The <span class="ui">LIVE</span> bar on the map shows what is happening in the game: big purchases by players, rare cards from packs, news about your assets, wind strength by country, deals, guild events and player achievements. It also shows the <span class="ui">COUNTRY OF THE DAY</span>: tap it to open <a href="/wiki/packs.html#daily-swaps">DAILY SWAPS</a>.</p>
+      <ul>
+        <li>The bar history shows the last 50 entries, split by day.</li>
+        <li>In <span class="ui">LIVE BAR CATEGORIES</span> you pick which kinds of events and which countries you want to see.</li>
+        <li>You can hide the bar and open it again later.</li>
+        <li>Big purchases appear in the bar with the company name. If you don't want that, open Settings, go to <span class="ui">PRIVACY</span> and switch off <span class="ui">SHOW MY COMPANY IN THE LIVE BAR</span>. Your purchases will then appear without your name.</li>
+      </ul>
+
       <h2 id="buttons">Other map buttons</h2>
-      <p><span class="ui">QUEST</span> opens the daily challenge and <span class="ui">BOUNTY</span> opens the daily and weekly bounties. Both are explained in <a href="/wiki/daily-play.html">Daily play</a>.</p>
+      <p><span class="ui">QUEST</span> opens the daily challenge and <span class="ui">BOUNTY</span> opens the daily, weekly and guild bounties. Both are explained in <a href="/wiki/daily-play.html">Daily play</a>. <span class="ui">BOOST</span> opens the boosts (see <a href="/wiki/diamonds-and-ads.html#boosts">Diamonds and ads</a>).</p>
+      <p>The buttons stand in two columns at the sides of the map. On the left are <span class="ui">BOUNTY</span>, <span class="ui">QUEST</span> and <span class="ui">BOOST</span>, and lower down your HQ buttons and the button that centres the map on you. With two or more HQs, the HQ button opens upwards with a label such as <span class="ui">HQ 3</span>. An HQ button is greyed out when the map is already showing its zone. On the right, under <span class="ui">FILTERS</span>, <span class="ui">GUILD</span> opens the guild panel and <span class="ui">CHAT</span> opens the chat, and lower down are the <span class="ui">AGENT</span> and Branch buttons. A dot on a button means something new. See <a href="/wiki/guilds.html">Guilds and friends</a>.</p>
+      <p>When the map is centred on you, the centre button changes its icon to a globe. Tap it again to zoom out and see every plane in the air. One more tap brings you back.</p>
       <p class="note">Numbers on this page are approximate. We tune the game economy often, and the game always shows the current values.</p>
-      <p class="updated">Last checked against the game: 10 November 2026.</p>
+      <p class="updated">Last checked against the game: 15 December 2026.</p>
     </article>
     <nav class="pager" aria-label="Previous and next topic"><a class="prev" href="/wiki/getting-started.html" rel="prev"><small>Previous</small><b>Getting started</b></a><a class="next" href="/wiki/assets.html" rel="next"><small>Next</small><b>Assets</b></a></nav>
   </main>
